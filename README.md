@@ -32,5 +32,5 @@ I'm Weiting
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=weiting-tw&layout=compact&langs_count=6)](https://github.com/anuraghazra/github-readme-stats)
 
-[![weiting's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=weiting)](https://github.com/anuraghazra/github-readme-stats)
+[![weiting's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=weiting&layout=compact&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
 
